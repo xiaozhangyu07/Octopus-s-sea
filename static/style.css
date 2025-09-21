@@ -1,0 +1,102 @@
+/* 全局样式 */
+body {
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* 封面样式 */
+.cover {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+.cover h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+.cover p {
+    font-size: 20px;
+    margin-top: 0;
+}
+
+/* 表单样式 */
+.post-form {
+    max-width: 700px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.post-form h2 {
+    margin-top: 0;
+    text-align: center;
+    color: #2575fc;
+}
+.post-form input[type="text"],
+.post-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+.post-form button {
+    background-color: #2575fc;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+.post-form button:hover {
+    background-color: #6a11cb;
+}
+
+/* 文章列表 */
+.posts {
+    max-width: 700px;
+    margin: 20px auto 60px auto;
+}
+.posts h2 {
+    color: #6a11cb;
+    text-align: center;
+}
+.post {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+.post h3 {
+    margin-top: 0;
+    color: #2575fc;
+}
+.post .time {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 10px;
+}
+.post .content {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* 响应式 */
+@media (max-width: 768px) {
+    .cover h1 {
+        font-size: 36px;
+    }
+    .cover p {
+        font-size: 16px;
+    }
+}

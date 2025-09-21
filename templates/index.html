@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>我的博客</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- 封面 -->
+    <header class="cover">
+        <h1>欢迎来到我的博客</h1>
+        <p>分享生活、学习与思考</p>
+    </header>
+
+    <!-- 发表文章表单 -->
+    <section class="post-form">
+        <h2>发布新文章</h2>
+        <form method="POST">
+            <input type="text" name="title" placeholder="文章标题" required>
+            <textarea name="content" placeholder="请输入正文..." rows="5" required></textarea>
+            <button type="submit">发布</button>
+        </form>
+    </section>
+
+    <!-- 文章列表 -->
+    <section class="posts">
+        <h2>文章列表</h2>
+        {% if posts %}
+            {% for post in posts %}
+                <div class="post">
+                    <h3>{{ post.title }}</h3>
+                    <p class="time">{{ post.time }}</p>
+                    <p class="content">{{ post.content }}</p>
+                </div>
+            {% endfor %}
+        {% else %}
+            <p>暂无文章，快来发布第一篇吧！</p>
+        {% endif %}
+    </section>
+</body>
+</html>
+
+
